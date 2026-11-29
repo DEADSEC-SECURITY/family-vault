@@ -116,7 +116,7 @@
     },
     {
       "label": "Docker: Deploy (Production Images)",
-      "detail": "Deploy using pre-built images from Docker Hub",
+      "detail": "Deploy using pre-built images from GitHub Container Registry",
       "type": "shell",
       "command": "docker compose up -d",
       "options": { "cwd": "${workspaceFolder}" },
