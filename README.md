@@ -2,7 +2,7 @@
 
 > A self-hostable "Family Operating System" for securely managing IDs, insurance, business documents, and important family information.
 
-[![Docker](https://img.shields.io/badge/Docker-Ready-blue)](https://hub.docker.com/r/elgon2003/family-vault)
+[![Docker](https://img.shields.io/badge/Docker-Ready-blue)](https://github.com/users/DEADSEC-SECURITY/packages/container/package/family-vault-backend)
 [![License: BSL 1.1](https://img.shields.io/badge/License-BSL%201.1-orange.svg)](LICENSE)
 
 <p align="center">
@@ -33,9 +33,9 @@ Family Vault is a secure, self-hosted digital vault that helps families organize
 - 2GB RAM minimum (4GB recommended)
 - 10GB disk space for data storage
 
-### Option A: Docker Hub (Fastest)
+### Option A: Pre-built container images
 
-Pre-built images are available on [Docker Hub](https://hub.docker.com/r/elgon2003/family-vault):
+GitHub Container Registry hosts the public [backend](https://github.com/users/DEADSEC-SECURITY/packages/container/package/family-vault-backend) and [frontend](https://github.com/users/DEADSEC-SECURITY/packages/container/package/family-vault-frontend) images.
 
 ```bash
 # Download the compose file and env template

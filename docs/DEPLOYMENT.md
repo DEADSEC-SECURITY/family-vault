@@ -73,7 +73,11 @@ This guide covers various deployment options for Family Vault.
 
 ## Using Pre-built Images
 
-Instead of building from source, use pre-built images from Docker Hub:
+The production Compose file uses public images from GitHub Container Registry.
+If you already have a Compose file, update its backend and frontend image lines
+to `ghcr.io/deadsec-security/family-vault-backend:latest` and
+`ghcr.io/deadsec-security/family-vault-frontend:latest`. Keep your existing
+project name, `.env`, and named volumes.
 
 ```yaml
 # docker-compose.yml
